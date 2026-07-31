@@ -63,10 +63,9 @@ Future Improvements
 * Integrate voice-based learning
 * Improve AI recommendations using machine learning
 ---
-## Contributors
-
+Contributors
 This project was developed collaboratively as part of an academic project.
 Contributions
 Both team members collaboratively designed, developed, tested, and integrated the AI adaptive tutoring system, including the adaptive learning logic, Streamlit interface, Bayesian Knowledge Tracing implementation, progress tracking, and overall system architecture.
-My primary responsibility: Japanese learning module, including the Japanese question bank and learning content.
-Teammate's primary responsibility: Physics learning module, including the Physics question bank and learning content.
+**My primary responsibility:** Japanese learning module, including the Japanese question bank and learning content.
+**Teammate's primary responsibility:** Physics learning module, including the Physics question bank and learning content.
