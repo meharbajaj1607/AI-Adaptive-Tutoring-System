@@ -1,7 +1,5 @@
-AI-Adaptive-Tutoring-System
-An AI-powered adaptive tutoring system that personalizes learning in Japanese and Physics using Bayesian Knowledge Tracing (BKT), explainable AI, and an interactive Streamlit interface. Built collaboratively as a team project
 
-AI Adaptive Tutoring System
+**AI Adaptive Tutoring System**
 
 Overview
 AI Adaptive Tutoring System is a web-based learning platform that personalizes the learning experience for students. It uses **Bayesian Knowledge Tracing (BKT)** to estimate the learner's knowledge level and adapts the difficulty of questions accordingly.
